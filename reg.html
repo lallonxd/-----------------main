@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/global.css">
+    <link rel="stylesheet" href="css/main-dark.css">
+    <link rel="stylesheet" href="css/login.css">
+    <title>Регистрация | DOTA 2 HUB</title>
+    <style>
+        main {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 80vh;
+        }
+        .form-container {
+            background-color: #1a1d21;
+            padding: 40px;
+            border-radius: 12px;
+            border: 1px solid #333;
+            width: 100%;
+            max-width: 400px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.5);
+        }
+        .form-container h2 {
+            margin-bottom: 25px;
+            text-align: center;
+            color: #ff4646;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+        .form-container input {
+            width: 100%;
+            padding: 12px;
+            margin-bottom: 15px;
+            background: #0b0d0f;
+            border: 1px solid #444;
+            border-radius: 4px;
+            color: white;
+            box-sizing: border-box;
+        }
+        .form-container input:focus {
+            border-color: #ff4646;
+            outline: none;
+        }
+        .reg-btn {
+            background-color: #ff4646;
+            color: white;
+            border: none;
+            padding: 12px;
+            width: 100%;
+            font-weight: bold;
+            cursor: pointer;
+            text-transform: uppercase;
+            transition: 0.2s;
+        }
+        .reg-btn:hover {
+            background-color: #e53e3e;
+        }
+        .form-footer {
+            margin-top: 20px;
+            text-align: center;
+            font-size: 14px;
+        }
+        .form-footer a {
+            color: #ff4646;
+            text-decoration: none;
+        }
+    </style>
+</head>
+<body>
+    <header> 
+        <a href="main.html" class="logo">DOTA 2</a>
+        <nav>
+            <a href="main.html">Главная</a>
+            <a href="heroes.html">Герои</a>
+            <a href="items.html">Предметы</a>
+        </nav>
+        <div class="right-header">
+            <a href="login.html">
+                <button class="login-btn">Вход</button>
+            </a>
+        </div>
+    </header>
+
+    <main>
+        <div class="form-container">
+            <h2>Создать аккаунт</h2>
+            <form>
+                <input type="text" placeholder="Придумайте логин" required>
+                <input type="email" placeholder="Ваша почта" required>
+                <input type="password" placeholder="Пароль" required>
+                <input type="password" placeholder="Повторите пароль" required>
+                <button type="submit" class="reg-btn">Зарегистрироваться</button>
+            </form>
+            <div class="form-footer">
+                <span>Уже зарегистрированы? </span><a href="login.html">Войти в профиль</a>
+            </div>
+        </div>
+    </main>
+    
+    <footer>
+        <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit.</p>
+    </footer>
+</body>
+</html>

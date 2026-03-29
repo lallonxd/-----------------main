@@ -1,0 +1,148 @@
+/* 1. Общие стили и Шапка */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background-color: #1b1e21; 
+    color: white;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 40px;
+    background-color: #0b0b0b;
+}
+
+.logo {
+    color: #f52c33 !important;
+    text-decoration: none;
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    font-size: 24px;
+}
+
+nav a {
+    color: #ffffff !important; 
+    text-decoration: none !important; 
+    margin: 0 15px;
+    font-size: 14px;
+    text-transform: uppercase;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #f52c33 !important; 
+}
+
+/* Кнопка Вход в шапке */
+button {
+    padding: 10px 20px;
+    border-radius: 8px;
+    border: none;
+    background-color: rgb(235, 204, 167);
+    font-size: 18px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+button:hover {
+    box-shadow: 0 0 10px rgb(221, 171, 110, 0.763);
+}
+
+
+section {
+    width: 100%;
+    height: 90vh;
+   
+    background-image: linear-gradient(rgba(0,0,0,0.8), rgba(0,0,0,0.8)), 
+                      url('https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/backgrounds/grey_wall.png');
+    background-repeat: no-repeat;   
+    background-size: cover; 
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+
+.form {
+    padding: 35px 30px;
+    background-color: rgba(0, 0, 0, 0.7);
+    width: 320px; 
+    display: flex;  
+    flex-direction: column;
+    border-radius: 15px;    
+    backdrop-filter: blur(15px);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+h2 {
+    color: white;
+    margin: 0 0 30px 0;
+    text-align: center;
+    text-transform: uppercase;
+    font-weight: 800;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+input[type="text"], 
+input[type="password"], 
+input[type="email"] {
+    width: 100%;
+    padding: 12px; 
+    border-radius: 8px;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    background-color: rgba(255, 255, 255, 0.05); 
+    color: white !important; 
+    outline: none; 
+    font-family: 'Times New Roman', serif;
+    font-size: 16px;
+    box-sizing: border-box; 
+}
+
+input:focus {
+    border-color: #f52c33;
+}
+
+input::placeholder {
+    color: rgba(255, 255, 255, 0.5);
+}
+
+
+input[type="button"] {
+    width: 100%;
+    padding: 12px;
+    border-radius: 8px;
+    border: none;
+    background-color: #ffffff;
+    color: #1b1e21;
+    font-weight: bold;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+input[type="button"]:hover {
+    background-color: #f52c33;
+    color: white;
+}
+
+
+.form > a {
+    margin-top: 25px;
+    text-align: center;
+    font-size: 14px;
+    color: #f52c33 !important; 
+    text-decoration: none !important; 
+}
+
+.form > a:hover {
+    text-decoration: underline !important; 
+}
